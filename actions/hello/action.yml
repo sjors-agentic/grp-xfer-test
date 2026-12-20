@@ -1,0 +1,7 @@
+name: hello
+description: hello
+runs:
+  using: composite
+  steps:
+    - run: echo "MARKER-ACTION-OK"
+      shell: bash
